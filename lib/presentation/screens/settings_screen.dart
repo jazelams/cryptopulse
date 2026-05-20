@@ -42,7 +42,7 @@ class SettingsScreen extends ConsumerWidget {
                       style: TextStyle(fontWeight: FontWeight.w600)),
                   secondary: const Icon(Icons.dark_mode_outlined),
                   value: isDark,
-                  activeColor: Theme.of(context).colorScheme.primary,
+                  activeThumbColor: Theme.of(context).colorScheme.primary,
                   onChanged: (value) => ref.read(themeProvider.notifier).toggleTheme(),
                 ),
                 Divider(
